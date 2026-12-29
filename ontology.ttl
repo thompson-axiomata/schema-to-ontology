@@ -1,0 +1,20 @@
+# Copyright © 2026 Thompson Axiomata LLC — Brent Alexander Thompson. All rights reserved.
+@prefix ex: <https://example.org/evidence/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://example.org/evidence/> a owl:Ontology ;
+  rdfs:label "Schema-to-Ontology Teaching Example" ;
+  dcterms:creator "Brent Alexander Thompson" ;
+  dcterms:publisher "Thompson Axiomata LLC" ;
+  dcterms:rights "Copyright © 2026 Thompson Axiomata LLC — Brent Alexander Thompson. All rights reserved." .
+ex:Equipment a owl:Class ; rdfs:label "Equipment" ; rdfs:comment "An identified physical asset in this teaching example." .
+ex:Site a owl:Class ; rdfs:label "Site" .
+ex:AssetRecord a owl:Class ; rdfs:label "Source asset record" .
+ex:Status a owl:Class ; rdfs:label "Operational status category" .
+ex:assetId a owl:DatatypeProperty .
+ex:locatedAt a owl:ObjectProperty .
+ex:status a owl:ObjectProperty .
+ex:Operational a ex:Status .
+ex:Retired a ex:Status .
