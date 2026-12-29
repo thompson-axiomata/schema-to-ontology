@@ -37,7 +37,7 @@ Results are written to `actual/` and checked against `expected/`. The run exits 
 
 All data is invented for teaching. Scope, limits and provenance are in [README.txt](README.txt). MIT licensed; see [LICENSE.txt](LICENSE.txt).
 
-Made by [Thompson Axiomata](https://thompsonaxiomata.com/).
+<a href="https://thompsonaxiomata.com/"><img src="https://raw.githubusercontent.com/thompson-axiomata/w3id-publisher/main/.github/brand-mark.svg" width="26" alt="Thompson Axiomata logo"></a> Made by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/).
 
 ## Verify saved results
 
