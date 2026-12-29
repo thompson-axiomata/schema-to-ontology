@@ -2,6 +2,18 @@
 
 Map six synthetic asset records from two CSV schemas into RDF, quarantine two ambiguous rows and query the result, with reproducible SHACL checks.
 
+## Ontology documentation
+
+<p align="center"><a href="https://thompson-axiomata.github.io/schema-to-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/schema-to-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Schema-to-Ontology Teaching Example, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/schema-to-ontology/) · 4 classes, 3 properties |
+| **Persistent IRI** | <https://example.org/evidence/> (teaching namespace, not resolvable) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/schema> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/schema/> |
+| **License** | [MIT (project repository)](https://github.com/thompson-axiomata/schema-to-ontology/blob/main/LICENSE.txt) |
+
 ## Run
 
 Python 3.10 or newer, in a fresh virtual environment:
